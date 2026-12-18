@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c11">
+  <title>Subramani Srinivasan | Software Engineer</title>
+  <meta name="description" content="Subramani Srinivasan, software engineer in Chennai. Explore my work on model deployment, GPU network benchmarking, and reliable data pipelines.">
+  <link rel="canonical" href="https://subramanisrinivasan.github.io/">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+    <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 18a5 5 0 0 1-.6-9.9A7 7 0 0 1 19 9.3a4.5 4.5 0 0 1-1 8.7M12 21V11m-4 4 4-4 4 4"/></symbol>
+    <symbol id="wave" viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></symbol>
+    <symbol id="database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Subramani Srinivasan, home">
+        <img src="mark.svg" width="32" height="36" alt="">Subramani<span>.</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <a class="contact-link" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="intro">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="signal"></span>Software Engineer II at Microsoft</p>
+        <h1 id="intro">Subramani<br>Srinivasan<span>.</span></h1>
+        <p class="intro-text">I build backend services for AI model deployment and GPU benchmarking. Previously, I worked on payment systems at Amazon.</p>
+        <div class="actions">
+          <a class="button" href="#projects">View projects <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="text-link" href="https://github.com/SubramaniSrinivasan">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          <a class="text-link" href="https://www.linkedin.com/in/subramani-srinivasan/">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+      </div>
+      <img class="stack-art" src="stack.svg" width="640" height="560" alt="" fetchpriority="high">
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="project-title">
+      <div class="section-title">
+        <h2 id="project-title"><span class="number">01 /</span> Selected projects</h2>
+        <p class="demo-note"><span aria-hidden="true"></span>Interactive demos with sample data</p>
+      </div>
+      <noscript>The projects below are readable without JavaScript. Enable JavaScript to try the interactive examples.</noscript>
+
+      <article class="project">
+        <div class="project-story">
+          <p class="category">Microsoft / Developer tools</p>
+          <h3>LLM deployment platform</h3>
+          <p>I built the dashboard, APIs, and SQL tracking behind a self-service deployment website. Teams could start a deployment and check its health in one place instead of working through a manual checklist.</p>
+          <p class="result"><strong>50+ deployments</strong> for <strong>10+ customers</strong></p>
+          <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>C#</li><li>ASP.NET Core</li><li>SQL</li></ul>
+        </div>
+        <div class="demo" id="rollout" hidden>
+          <div class="demo-header">
+            <h4><svg class="icon" aria-hidden="true"><use href="#cloud"/></svg> Deployment simulator</h4>
+            <button class="reset" type="button" aria-label="Reset deployment simulator"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg> Reset</button>
+          </div>
+          <div class="demo-body">
+            <ol class="stages">
+              <li>Request</li><li>Provision</li><li>Health check</li>
+            </ol>
+            <div class="controls">
+              <select id="scenario" aria-label="Simulated deployment scenario">
+                <option value="normal">Normal startup</option>
+                <option value="failure">Failed health check</option>
+              </select>
+              <button type="button" class="button run">Deploy model</button>
+            </div>
+            <p class="feedback" role="status">An accepted request doesn't mean the model is ready.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project benchmark">
+        <div class="project-story">
+          <p class="category">Microsoft / GPU infrastructure</p>
+          <h3>GPU network benchmarking</h3>
+          <p>I built the results and monitoring layer for a service that tests InfiniBand bandwidth between GPU servers. My Python pipeline validates results and stores them in Azure Data Explorer. Engineers can review them through an API and Grafana dashboards.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>Azure Functions</li><li>AKS</li><li>Kusto</li><li>Grafana</li></ul>
+        </div>
+        <div class="demo" id="bandwidth" hidden>
+          <div class="demo-header">
+            <h4><svg class="icon" aria-hidden="true"><use href="#wave"/></svg> Network throughput</h4>
+            <div class="segments" role="group" aria-label="Message size">
+              <button type="button" aria-pressed="false">64 KB</button>
+              <button type="button" aria-pressed="true">1 MB</button>
+              <button type="button" aria-pressed="false">8 MB</button>
+            </div>
+          </div>
+          <div class="demo-body">
+            <div class="readout" role="status">
+              <p><span class="metric-label">Average</span><strong id="mean"></strong> Gb/s</p>
+              <p><span class="metric-label">Peak</span><strong id="peak"></strong> Gb/s</p>
+            </div>
+            <svg class="plot" role="img" aria-label="Throughput across 12 simulated samples in gigabits per second" viewBox="0 0 480 112" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="area" x2="0" y2="1">
+                  <stop stop-color="currentColor" stop-opacity=".36"/>
+                  <stop offset="1" stop-color="currentColor" stop-opacity=".015"/>
+                </linearGradient>
+              </defs>
+              <path class="grid" d="M0 6H480M0 32H480M0 58H480M0 84H480M0 110H480"/>
+              <path id="area-path" fill="url(#area)"/>
+              <path id="line-path" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+              <circle id="last-sample" cx="474" r="4.5" fill="currentColor"/>
+            </svg>
+            <p class="hint">Change the message size to compare 12 simulated samples.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="project reports">
+        <div class="project-story">
+          <p class="category">Microsoft / Data engineering</p>
+          <h3>Outage reporting pipeline</h3>
+          <p>I designed a Python pipeline to publish per-server outage reports for billing. A retry checks what's already stored. A correction adds a new revision without erasing the original.</p>
+          <p class="result"><strong>14,000+ records</strong> tested in development, with <strong>zero duplicate writes</strong> on replay.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>PyArrow</li><li>Delta Lake</li><li>Azure</li></ul>
+        </div>
+        <div class="demo" id="ledger" hidden>
+          <div class="demo-header">
+            <h4><svg class="icon" aria-hidden="true"><use href="#database"/></svg> Report history</h4>
+            <button class="reset" type="button" aria-label="Reset report history"><svg class="icon" aria-hidden="true"><use href="#reset"/></svg> Reset</button>
+          </div>
+          <div class="demo-body">
+            <table>
+              <caption class="sr-only">Sample outage report revisions</caption>
+              <thead><tr><th>Revision</th><th>Servers</th><th>Downtime</th><th>Status</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <div class="controls">
+              <button class="button" type="button" id="replay">Replay latest</button>
+              <button class="button secondary" type="button" id="correct">Add correction</button>
+            </div>
+            <p class="feedback" role="status">One report stored. Replay it to test duplicate handling.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap section" id="experience" aria-labelledby="work-title">
+      <div class="section-title"><h2 id="work-title"><span class="number">02 /</span> Experience</h2></div>
+      <ol class="timeline">
+        <li>
+          <p class="dates">Jul 2024 - Present</p>
+          <div><h3>Microsoft</h3><p class="role">Software Engineer II</p></div>
+          <p>Built deployment tools and data pipelines for GPU clusters. Led configuration and Kubernetes changes for a model-hosting consolidation that cut end-to-end latency by about 30%.</p>
+        </li>
+        <li>
+          <p class="dates">Apr 2022 - Apr 2024</p>
+          <div><h3>Amazon</h3><p class="role">System Development Engineer</p></div>
+          <p>Automated expiry monitoring for 100+ certificates in payments infrastructure. Improved host monitoring to reduce incoming tickets by 10%.</p>
+        </li>
+        <li>
+          <p class="dates">Jan 2021 - Mar 2022</p>
+          <div><h3>Coda (Presidio)</h3><p class="role">Software Engineer</p></div>
+          <p>Developed Node.js APIs for a campus recruitment application and built PySpark batch jobs on AWS Glue to analyze electricity usage.</p>
+        </li>
+        <li>
+          <p class="dates">Oct 2019 - Jul 2020</p>
+          <div><h3>Amazon</h3><p class="role">Software Development Engineer Intern</p></div>
+          <p>Wrote Java automation to retry jobs after transient failures, reducing support tickets by 5%.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap section" id="skills" aria-labelledby="skills-title">
+      <div class="section-title"><h2 id="skills-title"><span class="number">03 /</span> Technical skills</h2></div>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>Python, SQL, C#, Java, TypeScript, JavaScript, KQL</dd></div>
+        <div><dt>Backend &amp; web</dt><dd>ASP.NET Core, Node.js, REST APIs, React, Spring Boot</dd></div>
+        <div><dt>Data</dt><dd>Delta Lake, PySpark, Azure Data Explorer, AWS Glue, PostgreSQL</dd></div>
+        <div><dt>Cloud &amp; operations</dt><dd>Azure, AWS, Kubernetes, Docker, Helm, Bicep, Grafana</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-body">
+        <div>
+          <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Chennai, India</p>
+          <h2>Get in touch<span>.</span></h2>
+          <a class="email" href="mailto:subramani_surya@hotmail.com">subramani_surya@hotmail.com <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="profiles">
+          <a class="text-link" href="https://github.com/SubramaniSrinivasan">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          <a class="text-link" href="https://www.linkedin.com/in/subramani-srinivasan/">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          <a class="text-link" href="https://leetcode.com/DragonSkeleton">LeetCode <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+      </div>
+      <div class="end">
+        <span>&copy; Subramani Srinivasan</span>
+        <a href="#home">Back to top <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
